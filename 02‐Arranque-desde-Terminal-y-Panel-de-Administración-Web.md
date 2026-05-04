@@ -31,7 +31,7 @@ ps aux | grep couchdb
 # Consultar el servidor HTTP
 curl http://127.0.0.1:5984/
 ```
-<img width="1926" height="547" alt="image" src="https://github.com/user-attachments/assets/04cba37b-c5ef-4011-8922-2a6029fb3d7c" />
+<img width="1024" height="768" alt="image" src="https://github.com/user-attachments/assets/4a70d57f-ae61-418e-8d9c-97391c16e9c1" />
 
 > **Respuesta esperada:**
 > ```json
