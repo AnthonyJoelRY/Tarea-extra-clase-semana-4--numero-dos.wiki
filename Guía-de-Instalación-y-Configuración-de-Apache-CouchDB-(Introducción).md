@@ -1,7 +1,3 @@
-# Guía de Instalación y Configuración de Apache CouchDB
-
-Esta documentación detalla los pasos seguidos para la instalación, configuración y verificación de **Apache CouchDB** en el servidor de desarrollo.
-
 ---
 
 ## 1. Introducción
