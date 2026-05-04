@@ -21,7 +21,6 @@ docker run -d \
   -e COUCHDB_PASSWORD=123 \
   couchdb:latest
 ```
-<img width="1024" height="768" alt="image" src="https://github.com/user-attachments/assets/3f6917d3-16a0-4571-bab3-62f6ff748350" />
 
 ### Parámetros explicados
 
@@ -41,7 +40,7 @@ adb7f0920cd91eb1c03c811cb6fc5f93b73704025dd6b8a987745c0714b3a4e0
 ```
 
 ---
-
+<img width="1024" height="768" alt="image" src="https://github.com/user-attachments/assets/3f6917d3-16a0-4571-bab3-62f6ff748350" />
 ## 3. Verificar el contenedor
 
 ```bash
