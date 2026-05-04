@@ -36,5 +36,6 @@ curl https://couchdb.apache.org/repo/keys.asc | gpg --dearmor | sudo tee /usr/sh
 ```bash
 echo "deb [signed-by=/usr/share/keyrings/couchdb-archive-keyring.gpg] https://apache.jfrog.io/artifactory/couchdb-deb $(lsb_release -cs) main" | sudo tee /etc/apt/sources.list.d/couchdb.list >/dev/null
 ```
+<img width="1024" height="768" alt="image" src="https://github.com/user-attachments/assets/5d6823bc-2e81-41a4-a4d4-412a253c1d01" />
 
 ---
