@@ -5,6 +5,7 @@
 sudo apt update
 sudo apt install -y couchdb
 ```
+<img width="1024" height="768" alt="image" src="https://github.com/user-attachments/assets/3d6eaa02-702a-464e-8e49-e4ed3961ba03" />
 
 ### Opciones del asistente de instalación (interfaz azul en terminal)
 
@@ -54,6 +55,7 @@ sudo systemctl status couchdb
 ```
 
 Debe aparecer como `active (running)`.
+<img width="1024" height="768" alt="image" src="https://github.com/user-attachments/assets/bce82a80-4700-4979-bbff-4f12c04190b8" />
 
 ### B. Probar la API con cURL
 
@@ -73,5 +75,6 @@ Respuesta esperada:
   "vendor": { "name": "The Apache Software Foundation" }
 }
 ```
+<img width="1024" height="768" alt="image" src="https://github.com/user-attachments/assets/69db1afc-1451-44b4-bdb5-e85be30bb7c2" />
 
 ---
