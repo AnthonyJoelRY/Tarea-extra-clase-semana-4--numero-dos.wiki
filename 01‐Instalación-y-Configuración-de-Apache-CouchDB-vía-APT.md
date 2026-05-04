@@ -1,5 +1,5 @@
 
-## 4. Instalación
+## Instalación
 
 ```bash
 sudo apt update
@@ -22,7 +22,7 @@ Durante la instalación aparecerá un asistente Debconf. Seleccionar según el c
 
 ---
 
-## 5. Configuración Post-Instalación
+## Configuración Post-Instalación
 
 Si necesitas cambiar el puerto o la dirección de escucha después de instalar:
 
@@ -46,7 +46,7 @@ sudo systemctl restart couchdb
 
 ---
 
-## 6. Verificación de la Instalación
+## Verificación de la Instalación
 
 ### A. Estado del servicio
 
