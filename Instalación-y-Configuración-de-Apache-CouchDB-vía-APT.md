@@ -77,4 +77,5 @@ Respuesta esperada:
 ```
 <img width="1024" height="768" alt="image" src="https://github.com/user-attachments/assets/69db1afc-1451-44b4-bdb5-e85be30bb7c2" />
 
+E
 ---
